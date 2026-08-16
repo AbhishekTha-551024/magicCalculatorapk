@@ -44,7 +44,7 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ isOpen, onClose })
                 Download Magic Calculator
               </h3>
               <p className="text-sm text-gray-300 mb-8 leading-relaxed">
-                Place your APK file as <code className="text-cyan-400 font-mono">app.apk</code> in the <code className="text-purple-400 font-mono">public/</code> folder. Clicking Download will instantly save your APK!
+                Click the download button below to instantly download <code className="text-cyan-400 font-mono font-bold">MagicCalculator-v1.0.apk</code> and install directly on your Android device.
               </p>
 
               {/* QR Code Simulation Box */}
@@ -61,12 +61,12 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ isOpen, onClose })
               {/* Action Buttons */}
               <div className="space-y-3">
                 <a
-                  href="/app-debug.apk"
-                  download="MagicCalculator.apk"
+                  href="/MagicCalculator-v1.0.apk"
+                  download="MagicCalculator-v1.0.apk"
                   className="w-full py-4 rounded-2xl bg-gradient-to-r from-purple-600 via-fuchsia-600 to-cyan-500 text-white font-bold text-sm shadow-lg shadow-purple-600/30 flex items-center justify-center gap-2 hover:opacity-95 transition-opacity"
                 >
                   <Download className="w-4 h-4 text-cyan-200" />
-                  Download
+                  Download APK (v1.0)
                 </a>
                 
                 <button
