@@ -76,7 +76,7 @@ export const Features: React.FC = () => {
         </div>
 
         {/* Features Grid / Horizontal Scroll on Mobile */}
-        <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-3 gap-6 overflow-x-auto pb-6 sm:overflow-visible no-scrollbar px-4 sm:px-0">
+        <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-6 overflow-x-auto pb-4 sm:pb-6 sm:overflow-visible no-scrollbar px-3 sm:px-0">
           {features.map((feature, idx) => (
             <motion.div
               key={idx}
@@ -84,35 +84,35 @@ export const Features: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="glass-card glass-card-hover rounded-3xl p-5 sm:p-8 relative overflow-hidden group flex flex-col justify-between border border-white/10 flex-shrink-0 w-[280px] sm:w-auto"
+              className="glass-card glass-card-hover rounded-2xl sm:rounded-3xl p-4 sm:p-7 relative overflow-hidden group flex flex-col justify-between border border-white/10 flex-shrink-0 w-[230px] sm:w-auto"
             >
               {/* Radial gradient glow on hover */}
               <div className={`absolute -right-12 -top-12 w-40 h-40 bg-gradient-to-br ${feature.gradient} rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500 pointer-events-none`} />
 
               <div>
                 {/* Top Icon & Badge */}
-                <div className="flex items-center justify-between mb-6">
-                  <div className="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:scale-110 transition-transform shadow-inner">
+                <div className="flex items-center justify-between mb-4 sm:mb-6">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:scale-110 transition-transform shadow-inner">
                     {feature.icon}
                   </div>
-                  <span className="text-xs font-semibold px-3 py-1 rounded-full bg-white/5 border border-white/10 text-purple-300">
+                  <span className="text-[10px] sm:text-xs font-semibold px-2.5 py-0.5 sm:py-1 rounded-full bg-white/5 border border-white/10 text-purple-300">
                     {feature.badge}
                   </span>
                 </div>
 
                 {/* Title */}
-                <h3 className="font-heading font-bold text-xl text-white mb-3 group-hover:text-cyan-300 transition-colors">
+                <h3 className="font-heading font-bold text-base sm:text-xl text-white mb-2 sm:mb-3 group-hover:text-cyan-300 transition-colors">
                   {feature.title}
                 </h3>
 
                 {/* Description */}
-                <p className="text-gray-400 text-sm leading-relaxed mb-6">
+                <p className="text-gray-400 text-xs sm:text-sm leading-relaxed mb-4 sm:mb-6">
                   {feature.description}
                 </p>
               </div>
 
               {/* Bottom Subtle Action or Tag */}
-              <div className="pt-4 border-t border-white/5 flex items-center justify-between text-xs text-gray-500 font-medium">
+              <div className="pt-3 sm:pt-4 border-t border-white/5 flex items-center justify-between text-[11px] sm:text-xs text-gray-500 font-medium">
                 <span className="flex items-center gap-1 text-purple-400">
                   <ShieldCheck className="w-3.5 h-3.5" /> Verified Secure
                 </span>

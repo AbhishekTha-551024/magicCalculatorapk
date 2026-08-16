@@ -21,45 +21,45 @@ export const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         
         {/* Developer Highlight Profile Card */}
-        <div className="glass-card rounded-3xl p-6 sm:p-8 border border-white/15 bg-gradient-to-br from-purple-950/40 via-[#0c0c1a] to-cyan-950/30 mb-12 shadow-2xl relative overflow-hidden">
-          <div className="absolute -top-24 -right-24 w-64 h-64 bg-purple-600/20 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute -bottom-24 -left-24 w-64 h-64 bg-cyan-500/20 rounded-full blur-3xl pointer-events-none" />
+        <div className="glass-card rounded-2xl sm:rounded-3xl p-4 sm:p-8 border border-white/15 bg-gradient-to-br from-purple-950/40 via-[#0c0c1a] to-cyan-950/30 mb-8 sm:mb-12 shadow-2xl relative overflow-hidden">
+          <div className="absolute -top-24 -right-24 w-48 sm:w-64 h-48 sm:h-64 bg-purple-600/20 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute -bottom-24 -left-24 w-48 sm:w-64 h-48 sm:h-64 bg-cyan-500/20 rounded-full blur-3xl pointer-events-none" />
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center relative z-10">
             
             {/* Developer Bio & Contact */}
-            <div className="lg:col-span-6 space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 text-xs font-semibold">
-                <User className="w-3.5 h-3.5 text-cyan-400" />
+            <div className="lg:col-span-6 space-y-3 sm:space-y-4">
+              <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 text-[11px] sm:text-xs font-semibold">
+                <User className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-cyan-400" />
                 Lead Developer & Creator
               </div>
 
               <div>
-                <h3 className="font-heading font-bold text-2xl sm:text-3xl text-white tracking-tight flex items-center gap-2.5">
+                <h3 className="font-heading font-bold text-xl sm:text-3xl text-white tracking-tight flex items-center gap-2">
                   Abhishek Singh
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" title="Available for opportunities" />
+                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" title="Available for opportunities" />
                 </h3>
-                <p className="text-sm text-gray-300 mt-1 flex items-center gap-2">
-                  <GraduationCap className="w-4 h-4 text-purple-400 shrink-0" />
+                <p className="text-xs sm:text-sm text-gray-300 mt-1 flex items-center gap-1.5">
+                  <GraduationCap className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-purple-400 shrink-0" />
                   <span>Computer Science & Engineering • <b>RGPV Bhopal</b> (2022 – 2026)</span>
                 </p>
               </div>
 
               {/* Contact Pill Buttons */}
-              <div className="flex flex-wrap items-center gap-3 pt-2">
+              <div className="flex flex-col xs:flex-row flex-wrap items-stretch xs:items-center gap-2 sm:gap-3 pt-1 sm:pt-2">
                 <a
                   href="mailto:AbhishekSingh12@gmail.com"
-                  className="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-purple-600/30 border border-white/10 hover:border-purple-500/50 text-white text-xs font-medium flex items-center gap-2 transition-all group shadow-sm"
+                  className="px-3 py-2 rounded-xl bg-white/5 hover:bg-purple-600/30 border border-white/10 hover:border-purple-500/50 text-white text-[11px] sm:text-xs font-medium flex items-center justify-center xs:justify-start gap-2 transition-all group shadow-sm"
                 >
-                  <Mail className="w-4 h-4 text-cyan-400 group-hover:scale-110 transition-transform" />
-                  <span>AbhishekSingh12@gmail.com</span>
+                  <Mail className="w-3.5 h-3.5 text-cyan-400 group-hover:scale-110 transition-transform" />
+                  <span className="truncate">AbhishekSingh12@gmail.com</span>
                 </a>
 
                 <a
                   href="tel:+918815114272"
-                  className="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-cyan-600/30 border border-white/10 hover:border-cyan-500/50 text-white text-xs font-medium flex items-center gap-2 transition-all group shadow-sm"
+                  className="px-3 py-2 rounded-xl bg-white/5 hover:bg-cyan-600/30 border border-white/10 hover:border-cyan-500/50 text-white text-[11px] sm:text-xs font-medium flex items-center justify-center xs:justify-start gap-2 transition-all group shadow-sm"
                 >
-                  <Phone className="w-4 h-4 text-emerald-400 group-hover:scale-110 transition-transform" />
+                  <Phone className="w-3.5 h-3.5 text-emerald-400 group-hover:scale-110 transition-transform" />
                   <span>+91 8815114272</span>
                 </a>
               </div>

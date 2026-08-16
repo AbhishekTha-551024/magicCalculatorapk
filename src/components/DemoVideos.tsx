@@ -89,7 +89,7 @@ export const DemoVideos: React.FC = () => {
         </div>
 
         {/* Horizontal Scroll on Mobile / 4-column Grid on Desktop */}
-        <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-6 overflow-x-auto pb-6 sm:overflow-visible no-scrollbar px-4 sm:px-0 max-w-7xl mx-auto">
+        <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6 overflow-x-auto pb-4 sm:pb-6 sm:overflow-visible no-scrollbar px-3 sm:px-0 max-w-7xl mx-auto">
           {reels.map((reel) => {
             const playing = isPlaying[reel.id];
             return (
@@ -99,7 +99,7 @@ export const DemoVideos: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: reel.id * 0.1 }}
-                className="group relative flex-shrink-0 w-[260px] sm:w-auto flex justify-center"
+                className="group relative flex-shrink-0 w-[185px] xs:w-[210px] sm:w-auto flex justify-center"
               >
                 {/* Vertical Phone Reel Card */}
                 <div 
@@ -126,12 +126,12 @@ export const DemoVideos: React.FC = () => {
                     <div className="absolute inset-0 bg-black/30 backdrop-blur-[0.5px] pointer-events-none -z-10" />
 
                     {/* Category & Views Badge */}
-                    <div className="absolute top-3 left-3 right-3 flex items-center justify-between z-20 pointer-events-none">
-                      <span className="text-[9px] font-semibold px-2 py-0.5 rounded-full bg-black/70 backdrop-blur-md text-cyan-300 border border-white/10">
+                    <div className="absolute top-2.5 left-2.5 right-2.5 sm:top-3 sm:left-3 sm:right-3 flex items-center justify-between z-20 pointer-events-none">
+                      <span className="text-[8px] sm:text-[9px] font-semibold px-2 py-0.5 rounded-full bg-black/75 backdrop-blur-md text-cyan-300 border border-white/10">
                         {reel.category}
                       </span>
-                      <div className="flex items-center gap-1 text-[10px] text-white/90 bg-black/70 backdrop-blur-md px-2 py-0.5 rounded-full border border-white/10">
-                        <Eye className="w-3 h-3 text-cyan-400" /> {reel.views}
+                      <div className="flex items-center gap-1 text-[9px] sm:text-[10px] text-white/90 bg-black/75 backdrop-blur-md px-1.5 sm:px-2 py-0.5 rounded-full border border-white/10">
+                        <Eye className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-cyan-400" /> {reel.views}
                       </div>
                     </div>
 
@@ -141,35 +141,35 @@ export const DemoVideos: React.FC = () => {
                         onClick={() => togglePlay(reel.id)}
                         className="absolute inset-0 flex items-center justify-center z-20 cursor-pointer group/btn"
                       >
-                        <div className="w-12 h-12 rounded-full bg-white/25 backdrop-blur-md border border-white/40 flex items-center justify-center text-white group-hover/btn:scale-110 group-hover/btn:bg-purple-600 transition-all shadow-2xl">
-                          <Play className="w-5 h-5 fill-white translate-x-0.5" />
+                        <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/25 backdrop-blur-md border border-white/40 flex items-center justify-center text-white group-hover/btn:scale-110 group-hover/btn:bg-purple-600 transition-all shadow-2xl">
+                          <Play className="w-4 h-4 sm:w-5 sm:h-5 fill-white translate-x-0.5" />
                         </div>
                       </div>
                     )}
 
                     {/* Fallback Display if video file needs to be placed */}
-                    <div className="absolute inset-0 bg-black/80 flex flex-col items-center justify-center p-4 text-center pointer-events-none -z-20">
-                      <FolderOpen className="w-12 h-12 text-purple-400 mb-2 animate-bounce" />
-                      <p className="text-[11px] font-semibold text-white mb-1">
+                    <div className="absolute inset-0 bg-black/80 flex flex-col items-center justify-center p-3 sm:p-4 text-center pointer-events-none -z-20">
+                      <FolderOpen className="w-8 h-8 sm:w-12 sm:h-12 text-purple-400 mb-1.5 sm:mb-2 animate-bounce" />
+                      <p className="text-[10px] sm:text-[11px] font-semibold text-white mb-0.5 sm:mb-1 truncate max-w-full">
                         {reel.videoSrc}
                       </p>
-                      <p className="text-[9px] text-gray-400">
-                        Place video in public/ folder
+                      <p className="text-[8px] sm:text-[9px] text-gray-400">
+                        Place in public/
                       </p>
                     </div>
 
                     {/* Bottom Floating Title on Thumbnail */}
                     {!playing && (
-                      <div className="absolute bottom-0 inset-x-0 p-3 bg-gradient-to-t from-black/95 via-black/70 to-transparent z-20 pointer-events-none">
-                        <h3 className="font-heading font-bold text-sm text-white mb-1 leading-snug line-clamp-2">
+                      <div className="absolute bottom-0 inset-x-0 p-2.5 sm:p-3 bg-gradient-to-t from-black/95 via-black/70 to-transparent z-20 pointer-events-none">
+                        <h3 className="font-heading font-bold text-xs sm:text-sm text-white mb-1 leading-tight line-clamp-2">
                           {reel.title}
                         </h3>
-                        <div className="flex items-center justify-between text-[10px] text-gray-300">
+                        <div className="flex items-center justify-between text-[9px] sm:text-[10px] text-gray-300">
                           <span className="flex items-center gap-1 text-pink-400 font-semibold">
-                            <Heart className="w-3 h-3 fill-pink-400" /> {reel.likes}
+                            <Heart className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-pink-400" /> {reel.likes}
                           </span>
                           <span className="text-cyan-300 font-medium flex items-center gap-1">
-                            Click Play to Watch
+                            Play
                           </span>
                         </div>
                       </div>
