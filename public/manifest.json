@@ -1,0 +1,44 @@
+{
+  "id": "/magic-calculator",
+  "name": "Magic Calculator — Secret Vault & Magician Toolkit",
+  "short_name": "Magic Calc",
+  "description": "Numbers on the Surface. Magic Underneath. Disguised AES-256 secret vault and impromptu magic trick toolkit for Android.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a12",
+  "theme_color": "#0a0a12",
+  "orientation": "portrait-primary",
+  "categories": ["utilities", "productivity", "entertainment"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Open Calculator Simulator",
+      "short_name": "Calculator",
+      "description": "Launch the interactive Magic Calculator simulator",
+      "url": "/",
+      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Download Android APK",
+      "short_name": "Download APK",
+      "description": "Directly download MagicCalculator-v1.0.apk",
+      "url": "/MagicCalculator-v1.0.apk",
+      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
+    }
+  ],
+  "prefer_related_applications": false
+}
