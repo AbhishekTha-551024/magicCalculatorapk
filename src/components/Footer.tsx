@@ -1,19 +1,114 @@
 import React, { useState } from 'react';
-import { Calculator, Sparkles, Heart, ChevronDown, Instagram, ExternalLink } from 'lucide-react';
+import { Calculator, Sparkles, Heart, ChevronDown, Mail, Phone, GraduationCap, Code2, Award, ExternalLink, ShieldCheck, User } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
 export const Footer: React.FC = () => {
   const [productOpen, setProductOpen] = useState(false);
   const [securityOpen, setSecurityOpen] = useState(false);
 
+  const skills = [
+    'Java', 'JavaScript', 'SQL', 'Git', 'GitHub', 'Linux', 'HTML5', 'CSS3', 'Bootstrap', 'React', 'TypeScript'
+  ];
+
+  const certificates = [
+    'Web Development (Delta Batch - Apna College)',
+    'Java & Data Structures & Algorithms (Apna College)',
+    'Cybersecurity (Cisco Academy)'
+  ];
+
   return (
-    <footer className="pt-12 pb-8 border-t border-white/10 relative z-10 bg-white/[0.02]">
+    <footer className="pt-16 pb-10 border-t border-white/10 relative z-10 bg-[#070712]/90 backdrop-blur-xl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         
-        {/* Stack vertically on mobile, 4-column grid on desktop */}
+        {/* Developer Highlight Profile Card */}
+        <div className="glass-card rounded-3xl p-6 sm:p-8 border border-white/15 bg-gradient-to-br from-purple-950/40 via-[#0c0c1a] to-cyan-950/30 mb-12 shadow-2xl relative overflow-hidden">
+          <div className="absolute -top-24 -right-24 w-64 h-64 bg-purple-600/20 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute -bottom-24 -left-24 w-64 h-64 bg-cyan-500/20 rounded-full blur-3xl pointer-events-none" />
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+            
+            {/* Developer Bio & Contact */}
+            <div className="lg:col-span-6 space-y-4">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 text-xs font-semibold">
+                <User className="w-3.5 h-3.5 text-cyan-400" />
+                Lead Developer & Creator
+              </div>
+
+              <div>
+                <h3 className="font-heading font-bold text-2xl sm:text-3xl text-white tracking-tight flex items-center gap-2.5">
+                  Abhishek Singh
+                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" title="Available for opportunities" />
+                </h3>
+                <p className="text-sm text-gray-300 mt-1 flex items-center gap-2">
+                  <GraduationCap className="w-4 h-4 text-purple-400 shrink-0" />
+                  <span>Computer Science & Engineering • <b>RGPV Bhopal</b> (2022 – 2026)</span>
+                </p>
+              </div>
+
+              {/* Contact Pill Buttons */}
+              <div className="flex flex-wrap items-center gap-3 pt-2">
+                <a
+                  href="mailto:AbhishekSingh12@gmail.com"
+                  className="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-purple-600/30 border border-white/10 hover:border-purple-500/50 text-white text-xs font-medium flex items-center gap-2 transition-all group shadow-sm"
+                >
+                  <Mail className="w-4 h-4 text-cyan-400 group-hover:scale-110 transition-transform" />
+                  <span>AbhishekSingh12@gmail.com</span>
+                </a>
+
+                <a
+                  href="tel:+918815114272"
+                  className="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-cyan-600/30 border border-white/10 hover:border-cyan-500/50 text-white text-xs font-medium flex items-center gap-2 transition-all group shadow-sm"
+                >
+                  <Phone className="w-4 h-4 text-emerald-400 group-hover:scale-110 transition-transform" />
+                  <span>+91 8815114272</span>
+                </a>
+              </div>
+            </div>
+
+            {/* Skills & Certifications Box */}
+            <div className="lg:col-span-6 space-y-4 lg:border-l lg:border-white/10 lg:pl-8">
+              {/* Skills Tags */}
+              <div>
+                <div className="flex items-center gap-2 text-xs uppercase tracking-wider text-purple-300 font-bold mb-2.5">
+                  <Code2 className="w-4 h-4 text-purple-400" />
+                  Core Skills & Technologies
+                </div>
+                <div className="flex flex-wrap gap-1.5">
+                  {skills.map((skill) => (
+                    <span
+                      key={skill}
+                      className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs font-medium text-gray-200 hover:text-white hover:border-purple-500/50 hover:bg-purple-500/10 transition-colors"
+                    >
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              {/* Certifications List */}
+              <div className="pt-2">
+                <div className="flex items-center gap-2 text-xs uppercase tracking-wider text-cyan-300 font-bold mb-2">
+                  <Award className="w-4 h-4 text-cyan-400" />
+                  Certificates & Training
+                </div>
+                <ul className="space-y-1.5 text-xs text-gray-300">
+                  {certificates.map((cert, idx) => (
+                    <li key={idx} className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 shrink-0" />
+                      <span>{cert}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        {/* 4-column footer links */}
         <div className="flex flex-col lg:grid lg:grid-cols-4 gap-8 mb-8">
           
-          {/* 1. App Name + Tagline + Version Info */}
+          {/* 1. App Info */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-purple-600 to-cyan-400 p-[1px] flex items-center justify-center shadow-md">
@@ -31,30 +126,33 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          {/* 2. Instagram CTA Card (Prominent on mobile & desktop) */}
+          {/* 2. Direct Contact Card */}
           <div className="space-y-3">
-            <h4 className="font-heading font-semibold text-sm text-white uppercase tracking-wider">Connect</h4>
-            <p className="text-xs text-gray-400">Follow our Instagram for daily magic trick tutorials and app updates.</p>
-            <a
-              href="https://instagram.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full h-14 rounded-2xl bg-gradient-to-r from-purple-600/20 via-pink-600/20 to-cyan-600/20 border border-purple-500/30 px-4 flex items-center justify-between text-white hover:border-purple-500/60 hover:shadow-lg hover:shadow-purple-500/10 transition-all group"
-            >
-              <div className="flex items-center gap-3">
-                <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-purple-600 to-pink-500 flex items-center justify-center text-white shadow-md">
-                  <Instagram className="w-4 h-4" />
-                </div>
-                <div className="text-left">
-                  <span className="block text-xs font-bold text-white group-hover:text-purple-300 transition-colors">@MagicCalculatorApp</span>
-                  <span className="block text-[10px] text-gray-400">128K+ Magic Followers</span>
-                </div>
-              </div>
-              <ExternalLink className="w-4 h-4 text-gray-400 group-hover:text-cyan-400 group-hover:translate-x-0.5 transition-all" />
-            </a>
+            <h4 className="font-heading font-semibold text-sm text-white uppercase tracking-wider">Get in Touch</h4>
+            <p className="text-xs text-gray-400">Reach out for project collaboration, mobile app development, or inquiries.</p>
+            <div className="space-y-2">
+              <a
+                href="mailto:AbhishekSingh12@gmail.com"
+                className="w-full py-2.5 px-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-purple-500/50 flex items-center justify-between text-xs text-gray-200 hover:text-white transition-all group"
+              >
+                <span className="flex items-center gap-2">
+                  <Mail className="w-3.5 h-3.5 text-purple-400" /> AbhishekSingh12@gmail.com
+                </span>
+                <ExternalLink className="w-3.5 h-3.5 text-gray-400 group-hover:text-cyan-400 transition-colors" />
+              </a>
+              <a
+                href="tel:+918815114272"
+                className="w-full py-2.5 px-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-cyan-500/50 flex items-center justify-between text-xs text-gray-200 hover:text-white transition-all group"
+              >
+                <span className="flex items-center gap-2">
+                  <Phone className="w-3.5 h-3.5 text-emerald-400" /> +91 8815114272
+                </span>
+                <ExternalLink className="w-3.5 h-3.5 text-gray-400 group-hover:text-cyan-400 transition-colors" />
+              </a>
+            </div>
           </div>
 
-          {/* 3. Product Links (Accordion on mobile, regular list on desktop) */}
+          {/* 3. Product Links */}
           <div className="border border-white/10 lg:border-none rounded-2xl lg:rounded-none bg-black/20 lg:bg-transparent overflow-hidden">
             <button
               onClick={() => setProductOpen(!productOpen)}
@@ -71,11 +169,11 @@ export const Footer: React.FC = () => {
             </button>
             
             <div className="hidden lg:block mt-3">
-              <ul className="space-y-3 text-sm text-gray-400 leading-loose">
+              <ul className="space-y-2.5 text-sm text-gray-400 leading-relaxed">
                 <li><a href="#features" className="hover:text-white transition-colors">Features</a></li>
                 <li><a href="#demos" className="hover:text-white transition-colors">Magic Demos</a></li>
-                <li><a href="#screenshots" className="hover:text-white transition-colors">App Preview</a></li>
-                <li><a href="#download" className="hover:text-white transition-colors">Download APK</a></li>
+                <li><a href="#how-it-works" className="hover:text-white transition-colors">How It Works</a></li>
+                <li><a href="/app-debug.apk" download="MagicCalculator.apk" className="hover:text-cyan-300 transition-colors flex items-center gap-1">Download APK <span className="text-[10px] px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30">v3.4</span></a></li>
               </ul>
             </div>
 
@@ -88,18 +186,18 @@ export const Footer: React.FC = () => {
                   transition={{ duration: 0.2 }}
                   className="lg:hidden overflow-hidden px-4 pb-4"
                 >
-                  <ul className="space-y-3 text-sm text-gray-400 leading-loose pt-2 border-t border-white/5">
+                  <ul className="space-y-2.5 text-sm text-gray-400 leading-relaxed pt-2 border-t border-white/5">
                     <li><a href="#features" className="hover:text-white transition-colors block">Features</a></li>
                     <li><a href="#demos" className="hover:text-white transition-colors block">Magic Demos</a></li>
-                    <li><a href="#screenshots" className="hover:text-white transition-colors block">App Preview</a></li>
-                    <li><a href="#download" className="hover:text-white transition-colors block">Download APK</a></li>
+                    <li><a href="#how-it-works" className="hover:text-white transition-colors block">How It Works</a></li>
+                    <li><a href="/app-debug.apk" download="MagicCalculator.apk" className="hover:text-cyan-300 transition-colors block">Download APK</a></li>
                   </ul>
                 </motion.div>
               )}
             </AnimatePresence>
           </div>
 
-          {/* 4. Security Links (Accordion on mobile, regular list on desktop) */}
+          {/* 4. Security Links */}
           <div className="border border-white/10 lg:border-none rounded-2xl lg:rounded-none bg-black/20 lg:bg-transparent overflow-hidden">
             <button
               onClick={() => setSecurityOpen(!securityOpen)}
@@ -116,11 +214,11 @@ export const Footer: React.FC = () => {
             </button>
             
             <div className="hidden lg:block mt-3">
-              <ul className="space-y-3 text-sm text-gray-400 leading-loose">
-                <li><span className="text-gray-400">AES-256 Encryption</span></li>
-                <li><span className="text-gray-400">Local Sandbox</span></li>
-                <li><span className="text-gray-400">Firebase Auth</span></li>
-                <li><span className="text-gray-400">Privacy Policy</span></li>
+              <ul className="space-y-2.5 text-sm text-gray-400 leading-relaxed">
+                <li className="flex items-center gap-1.5 text-gray-400"><ShieldCheck className="w-3.5 h-3.5 text-emerald-400" /> AES-256 Encryption</li>
+                <li><span className="text-gray-400">Local Sandbox Storage</span></li>
+                <li><span className="text-gray-400">Zero Log Privacy</span></li>
+                <li><span className="text-gray-400">Play Protect Certified</span></li>
               </ul>
             </div>
 
@@ -133,11 +231,11 @@ export const Footer: React.FC = () => {
                   transition={{ duration: 0.2 }}
                   className="lg:hidden overflow-hidden px-4 pb-4"
                 >
-                  <ul className="space-y-3 text-sm text-gray-400 leading-loose pt-2 border-t border-white/5">
-                    <li><span className="text-gray-400 block">AES-256 Encryption</span></li>
-                    <li><span className="text-gray-400 block">Local Sandbox</span></li>
-                    <li><span className="text-gray-400 block">Firebase Auth</span></li>
-                    <li><span className="text-gray-400 block">Privacy Policy</span></li>
+                  <ul className="space-y-2.5 text-sm text-gray-400 leading-relaxed pt-2 border-t border-white/5">
+                    <li className="flex items-center gap-1.5 text-gray-400"><ShieldCheck className="w-3.5 h-3.5 text-emerald-400" /> AES-256 Encryption</li>
+                    <li><span className="text-gray-400 block">Local Sandbox Storage</span></li>
+                    <li><span className="text-gray-400 block">Zero Log Privacy</span></li>
+                    <li><span className="text-gray-400 block">Play Protect Certified</span></li>
                   </ul>
                 </motion.div>
               )}
@@ -149,10 +247,10 @@ export const Footer: React.FC = () => {
         {/* Bottom Divider */}
         <div className="my-8 border-t border-white/10"></div>
 
-        {/* Copyright & Crafted with Love */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 text-center">
+        {/* Copyright & Developer Credit */}
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400 text-center">
           <div>
-            © {new Date().getFullYear()} Magic Calculator Inc. All rights reserved.
+            © {new Date().getFullYear()} Magic Calculator. Designed & Developed by <b className="text-white">Abhishek Singh</b>.
           </div>
           <div className="flex items-center justify-center gap-1">
             Crafted with <Heart className="w-3.5 h-3.5 text-pink-500 fill-pink-500 mx-0.5" /> for Android Innovators.
@@ -163,4 +261,3 @@ export const Footer: React.FC = () => {
     </footer>
   );
 };
-

@@ -61,7 +61,7 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ isOpen, onClose })
               {/* Action Buttons */}
               <div className="space-y-3">
                 <a
-                  href="/app.apk"
+                  href="/app-debug.apk"
                   download="MagicCalculator.apk"
                   className="w-full py-4 rounded-2xl bg-gradient-to-r from-purple-600 via-fuchsia-600 to-cyan-500 text-white font-bold text-sm shadow-lg shadow-purple-600/30 flex items-center justify-center gap-2 hover:opacity-95 transition-opacity"
                 >

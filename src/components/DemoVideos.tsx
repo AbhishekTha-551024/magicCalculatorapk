@@ -88,8 +88,8 @@ export const DemoVideos: React.FC = () => {
           </motion.div>
         </div>
 
-        {/* Horizontal Scroll on Mobile / Grid on Desktop */}
-        <div className="flex sm:grid sm:grid-cols-3 gap-6 overflow-x-auto pb-6 sm:overflow-visible no-scrollbar px-4 sm:px-0 max-w-5xl mx-auto">
+        {/* Horizontal Scroll on Mobile / 4-column Grid on Desktop */}
+        <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-6 overflow-x-auto pb-6 sm:overflow-visible no-scrollbar px-4 sm:px-0 max-w-7xl mx-auto">
           {reels.map((reel) => {
             const playing = isPlaying[reel.id];
             return (
