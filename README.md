@@ -43,7 +43,7 @@
 2. **Impromptu Magic Performances**: Perform impossible mind-reading and card prediction tricks using device sensors, camera gesture detection, and magnetic field triggers.
 3. **Decoy Passcode Protection**: Enter a secondary decoy PIN under duress to open a convincing empty calculator history while keeping the real vault hidden.
 
-This repository contains the **full interactive showcase web application** built with React 19, Motion, and Tailwind CSS v4, complete with a bundled **Android APK binary** (`app-debug.apk`) and real feature demo videos.
+This repository contains the **full interactive showcase web application** built with React 19, Motion, and Tailwind CSS v4, complete with a bundled **Android APK binary** (`MagicCalculator-v1.0.apk`) and real feature demo videos.
 
 ---
 
@@ -100,7 +100,7 @@ The project includes 4 pre-bundled 9:16 vertical video reels in the [`public/`](
 | [`public/video2.mp4`](public/video2.mp4) | **Camera ML Mind Reading Trick** | Live performance of spectator card prediction using camera and sensor triggers |
 | [`public/video3.mp4`](public/video3.mp4) | **Magnetometer Sensor Easter Egg** | Passing a neodymium magnet near the speaker to unlock hidden magician mode |
 | [`public/video4.mp4`](public/video4.mp4) | **Decoy Passcode & Emergency Wipe** | Demonstrates entering decoy PIN to reveal a fake empty vault |
-| [`public/app-debug.apk`](public/app-debug.apk) | **Android APK Binary** | Ready-to-install debug build for Android 10, 11, 12, 13, 14, and 15 |
+| [`public/MagicCalculator-v1.0.apk`](public/MagicCalculator-v1.0.apk) | **Android APK Binary** | Ready-to-install build for Android 10, 11, 12, 13, 14, and 15 |
 
 ---
 
@@ -109,7 +109,7 @@ The project includes 4 pre-bundled 9:16 vertical video reels in the [`public/`](
 ```
 magicCalculatorapk/
 ├── public/                     # Static media & APK binaries
-│   ├── app-debug.apk           # Compiled Android APK binary (22.8 MB)
+│   ├── MagicCalculator-v1.0.apk # Compiled Android APK binary (22.8 MB)
 │   ├── video1.mp4              # Reel 1 video file
 │   ├── video2.mp4              # Reel 2 video file
 │   ├── video3.mp4              # Reel 3 video file
