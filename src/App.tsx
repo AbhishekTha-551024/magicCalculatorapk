@@ -9,6 +9,7 @@ import { CursorEffect } from './components/CursorEffect';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { Features } from './components/Features';
+import { HowItWorks } from './components/HowItWorks';
 import { DemoVideos } from './components/DemoVideos';
 import { CtaSection } from './components/CtaSection';
 import { Footer } from './components/Footer';
@@ -33,6 +34,7 @@ export default function App() {
         <Hero onOpenDownload={() => setDownloadModalOpen(true)} />
         <DemoVideos />
         <Features />
+        <HowItWorks />
         <CtaSection onOpenDownload={() => setDownloadModalOpen(true)} />
       </main>
 

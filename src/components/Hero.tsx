@@ -19,7 +19,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDownload }) => {
   const [shakeAnimation, setShakeAnimation] = useState(false);
   const [displayedText1, setDisplayedText1] = useState('');
   const [displayedText2, setDisplayedText2] = useState('');
-  const [cursorPhase, setCursorPhase] = useState<1 | 2>(1);
+  const [cursorPhase, setCursorPhase] = useState<0 | 1 | 2>(1);
 
   useEffect(() => {
     const text1 = "The Calculator That";

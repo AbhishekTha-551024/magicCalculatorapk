@@ -173,7 +173,7 @@ export const Footer: React.FC = () => {
                 <li><a href="#features" className="hover:text-white transition-colors">Features</a></li>
                 <li><a href="#demos" className="hover:text-white transition-colors">Magic Demos</a></li>
                 <li><a href="#how-it-works" className="hover:text-white transition-colors">How It Works</a></li>
-                <li><a href="/MagicCalculator-v1.0.apk" download="MagicCalculator-v1.0.apk" className="hover:text-cyan-300 transition-colors flex items-center gap-1">Download APK <span className="text-[10px] px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30">v1.0</span></a></li>
+                <li><a href="/MagicCalculator_v3.apk" download="MagicCalculator_v3.apk" className="hover:text-cyan-300 transition-colors flex items-center gap-1">Download APK <span className="text-[10px] px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30">v3.0</span></a></li>
               </ul>
             </div>
 
@@ -190,7 +190,7 @@ export const Footer: React.FC = () => {
                     <li><a href="#features" className="hover:text-white transition-colors block">Features</a></li>
                     <li><a href="#demos" className="hover:text-white transition-colors block">Magic Demos</a></li>
                     <li><a href="#how-it-works" className="hover:text-white transition-colors block">How It Works</a></li>
-                    <li><a href="/MagicCalculator-v1.0.apk" download="MagicCalculator-v1.0.apk" className="hover:text-cyan-300 transition-colors block">Download APK (v1.0)</a></li>
+                    <li><a href="/MagicCalculator_v3.apk" download="MagicCalculator_v3.apk" className="hover:text-cyan-300 transition-colors block">Download APK (v3.0)</a></li>
                   </ul>
                 </motion.div>
               )}

@@ -2,5 +2,5 @@
   "name": "Magic Calculator",
   "description": "An award-winning landing page for Magic Calculator - the ultimate disguised secret vault and magic trick toolkit for Android.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }

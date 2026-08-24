@@ -22,6 +22,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDownload }) => {
   const navLinks = [
     { name: 'Features', href: '#features' },
     { name: 'Demos', href: '#demos' },
+    { name: 'How It Works', href: '#how-it-works' },
   ];
 
   return (
