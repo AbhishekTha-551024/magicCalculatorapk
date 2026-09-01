@@ -89,7 +89,7 @@ export const DemoVideos: React.FC = () => {
         </div>
 
         {/* Horizontal Scroll on Mobile / 4-column Grid on Desktop */}
-        <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6 overflow-x-auto pb-4 sm:pb-6 sm:overflow-visible no-scrollbar px-3 sm:px-0 max-w-7xl mx-auto">
+        <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 overflow-x-auto pb-4 sm:pb-6 sm:overflow-visible no-scrollbar px-4 sm:px-0 max-w-7xl mx-auto snap-x snap-mandatory touch-pan-x">
           {reels.map((reel) => {
             const playing = isPlaying[reel.id];
             return (
@@ -99,7 +99,7 @@ export const DemoVideos: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: reel.id * 0.1 }}
-                className="group relative flex-shrink-0 w-[185px] xs:w-[210px] sm:w-auto flex justify-center"
+                className="group relative flex-shrink-0 w-[230px] xs:w-[260px] sm:w-auto flex justify-center snap-center"
               >
                 {/* Vertical Phone Reel Card */}
                 <div 

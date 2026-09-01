@@ -150,7 +150,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDownload }) => {
             </div>
 
             {/* Main Headline with Typewriter Effect */}
-            <h1 className="font-heading text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.1] mb-6 min-h-[2.4em] sm:min-h-[2.2em]">
+            <h1 className="font-heading text-3xl xs:text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.1] mb-4 sm:mb-6 min-h-[2.8em] xs:min-h-[2.4em] sm:min-h-[2.2em]">
               <span className="block text-white">
                 {displayedText1}
                 {cursorPhase === 1 && (
@@ -166,22 +166,22 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDownload }) => {
             </h1>
 
             {/* Subheadline */}
-            <p className="text-lg sm:text-xl text-gray-300 max-w-xl mb-8 font-normal leading-relaxed">
+            <p className="text-base sm:text-xl text-gray-300 max-w-xl mb-6 sm:mb-8 font-normal leading-relaxed">
               Numbers on the Surface. <span className="text-cyan-400 font-semibold">Magic Underneath.</span>
             </p>
 
             {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto mb-10">
+            <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 w-full sm:w-auto mb-8 sm:mb-10">
               <Magnetic>
                 <motion.button
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.97 }}
                   onClick={onOpenDownload}
-                  className="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-purple-600 via-fuchsia-600 to-cyan-500 text-white font-bold text-base shadow-xl shadow-purple-600/30 flex items-center justify-center gap-3 group relative overflow-hidden"
+                  className="w-full sm:w-auto px-7 py-3.5 sm:px-8 sm:py-4 rounded-2xl bg-gradient-to-r from-purple-600 via-fuchsia-600 to-cyan-500 text-white font-bold text-sm sm:text-base shadow-xl shadow-purple-600/30 flex items-center justify-center gap-3 group relative overflow-hidden"
                 >
                   <div className="absolute inset-0 bg-white/20 opacity-0 group-hover:opacity-100 transition-opacity" />
                   <Download className="w-5 h-5 text-cyan-200 group-hover:translate-y-0.5 transition-transform" />
-                  Download
+                  Download APK
                 </motion.button>
               </Magnetic>
 
@@ -190,7 +190,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDownload }) => {
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.97 }}
                   href="#demos"
-                  className="w-full sm:w-auto px-7 py-4 rounded-2xl glass-card hover:bg-white/10 text-white font-semibold text-base flex items-center justify-center gap-2.5 transition-colors border border-white/10"
+                  className="w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl glass-card hover:bg-white/10 text-white font-semibold text-sm sm:text-base flex items-center justify-center gap-2.5 transition-colors border border-white/10"
                 >
                   <Play className="w-4 h-4 text-purple-400 fill-purple-400" />
                   Watch Magic Demo
@@ -199,22 +199,22 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDownload }) => {
             </div>
 
             {/* Trust Badges */}
-            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-6 text-sm text-gray-400 border-t border-white/10 pt-6 w-full">
+            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 sm:gap-6 text-xs sm:text-sm text-gray-400 border-t border-white/10 pt-5 sm:pt-6 w-full">
               <div className="flex items-center gap-2">
                 <div className="flex text-amber-400">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-amber-400" />
+                    <Star key={i} className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-amber-400" />
                   ))}
                 </div>
                 <span className="font-semibold text-white">4.9/5</span>
-                <span className="text-xs">(50k+ Reviews)</span>
+                <span className="text-[11px] sm:text-xs text-gray-400">(50k+ Reviews)</span>
               </div>
-              <div className="flex items-center gap-2">
-                <Shield className="w-4 h-4 text-cyan-400" />
+              <div className="flex items-center gap-1.5 sm:gap-2">
+                <Shield className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-cyan-400" />
                 <span>AES-256 Encrypted</span>
               </div>
-              <div className="flex items-center gap-2">
-                <Zap className="w-4 h-4 text-purple-400" />
+              <div className="flex items-center gap-1.5 sm:gap-2">
+                <Zap className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-purple-400" />
                 <span>Zero Battery Drain</span>
               </div>
             </div>
@@ -225,7 +225,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDownload }) => {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 0.95 }}
             transition={{ duration: 0.9, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-5 hidden lg:flex justify-center relative"
+            className="lg:col-span-5 flex justify-center relative w-full mt-6 lg:mt-0"
           >
             {/* Glowing Backdrop behind phone */}
             <div className="absolute inset-0 bg-gradient-to-tr from-purple-600/30 to-cyan-500/30 rounded-3xl blur-3xl -z-10 scale-90 animate-pulse-slow" />
@@ -234,7 +234,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDownload }) => {
             <motion.div
               animate={shakeAnimation ? { x: [-10, 10, -10, 10, 0], y: [-5, 5, -5, 5, 0] } : {}}
               transition={{ duration: 0.4 }}
-              className="relative w-[280px] sm:w-[350px] h-[580px] sm:h-[680px] bg-[#0e0e1a] rounded-[48px] p-3 border-4 border-white/15 shadow-[0_25px_60px_-15px_rgba(124,58,237,0.4)]"
+              className="relative w-[290px] xs:w-[320px] sm:w-[350px] h-[550px] xs:h-[590px] sm:h-[680px] bg-[#0e0e1a] rounded-[42px] sm:rounded-[48px] p-2.5 sm:p-3 border-4 border-white/15 shadow-[0_25px_60px_-15px_rgba(124,58,237,0.4)]"
             >
               {/* Phone Speaker Notch */}
               <div className="absolute top-6 left-1/2 -translate-x-1/2 w-28 h-5 bg-black rounded-full z-30 flex items-center justify-center gap-2">

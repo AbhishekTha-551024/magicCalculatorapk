@@ -35,8 +35,8 @@
     {
       "name": "Download Android APK",
       "short_name": "Download APK",
-      "description": "Directly download MagicCalculator_v3.apk",
-      "url": "/MagicCalculator_v3.apk",
+      "description": "Directly download Magic Calculator.apk",
+      "url": "/Magic Calculator.apk",
       "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
     }
   ],
