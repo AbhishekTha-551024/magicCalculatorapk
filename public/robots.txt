@@ -1,0 +1,15 @@
+# robots.txt for https://magiccalcs.in/
+User-agent: *
+Allow: /
+
+# Ensure Google favicon, search, and image bots can crawl icons and pages freely
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-Favicon
+Allow: /
+
+Sitemap: https://magiccalcs.in/sitemap.xml
