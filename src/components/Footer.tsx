@@ -68,11 +68,11 @@ export const Footer: React.FC = () => {
                 </a>
 
                 <a
-                  href="tel:+918815114272"
+                  href="tel:+918815114276"
                   className="px-3 py-2 rounded-xl bg-white/5 hover:bg-cyan-600/30 border border-white/10 hover:border-cyan-500/50 text-white text-[11px] sm:text-xs font-medium flex items-center justify-center xs:justify-start gap-2 transition-all group shadow-sm"
                 >
                   <Phone className="w-3.5 h-3.5 text-emerald-400 group-hover:scale-110 transition-transform" />
-                  <span>+91 8815114272</span>
+                  <span>+91 8815114276</span>
                 </a>
               </div>
             </div>
