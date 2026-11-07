@@ -153,11 +153,11 @@ export const Footer: React.FC = () => {
                 <ExternalLink className="w-3.5 h-3.5 text-gray-400 group-hover:text-cyan-400 transition-colors" />
               </a>
               <a
-                href="tel:+918815114272"
+                href="tel:+918815114276"
                 className="w-full py-2.5 px-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-cyan-500/50 flex items-center justify-between text-xs text-gray-200 hover:text-white transition-all group"
               >
                 <span className="flex items-center gap-2">
-                  <Phone className="w-3.5 h-3.5 text-emerald-400" /> +91 8815114272
+                  <Phone className="w-3.5 h-3.5 text-emerald-400" /> +91 8815114276
                 </span>
                 <ExternalLink className="w-3.5 h-3.5 text-gray-400 group-hover:text-cyan-400 transition-colors" />
               </a>
