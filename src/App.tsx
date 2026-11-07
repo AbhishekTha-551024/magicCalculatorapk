@@ -14,7 +14,6 @@ import { DemoVideos } from './components/DemoVideos';
 import { CtaSection } from './components/CtaSection';
 import { Footer } from './components/Footer';
 import { DownloadModal } from './components/DownloadModal';
-import { DownloadStatsWidget } from './components/DownloadStatsWidget';
 
 export default function App() {
   const [downloadModalOpen, setDownloadModalOpen] = useState(false);
@@ -47,9 +46,6 @@ export default function App() {
         isOpen={downloadModalOpen}
         onClose={() => setDownloadModalOpen(false)}
       />
-
-      {/* Small Floating Live Download Counter Status Bar */}
-      <DownloadStatsWidget />
     </div>
   );
 }

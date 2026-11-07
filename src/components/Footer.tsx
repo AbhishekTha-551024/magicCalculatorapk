@@ -1,22 +1,10 @@
-import React, { useState, useEffect } from 'react';
-import { Calculator, Sparkles, Heart, ChevronDown, Mail, Phone, GraduationCap, Code2, Award, ExternalLink, ShieldCheck, User, Download, TrendingUp, Activity } from 'lucide-react';
+import React, { useState } from 'react';
+import { Calculator, Sparkles, Heart, ChevronDown, Mail, Phone, GraduationCap, Code2, Award, ExternalLink, ShieldCheck, User } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
-import { fetchLiveDownloadStats, subscribeToDownloads, trackDownload, DownloadStats } from '../utils/downloadTracker';
 
 export const Footer: React.FC = () => {
   const [productOpen, setProductOpen] = useState(false);
   const [securityOpen, setSecurityOpen] = useState(false);
-  const [stats, setStats] = useState<DownloadStats>({
-    totalDownloads: 0,
-    todayDownloads: 0,
-    lastDownloadTime: 'No downloads yet',
-  });
-
-  useEffect(() => {
-    fetchLiveDownloadStats().then(setStats);
-    const unsubscribe = subscribeToDownloads(setStats);
-    return () => unsubscribe();
-  }, []);
 
   const skills = [
     'Java', 'JavaScript', 'SQL', 'Git', 'GitHub', 'Linux', 'HTML5', 'CSS3', 'Bootstrap', 'React', 'TypeScript'
@@ -185,7 +173,7 @@ export const Footer: React.FC = () => {
                 <li><a href="#features" className="hover:text-white transition-colors">Features</a></li>
                 <li><a href="#demos" className="hover:text-white transition-colors">Magic Demos</a></li>
                 <li><a href="#how-it-works" className="hover:text-white transition-colors">How It Works</a></li>
-                <li><a href="/Magic Calculator.apk" download="Magic Calculator.apk" onClick={() => trackDownload('footer_product_link')} className="hover:text-cyan-300 transition-colors flex items-center gap-1">Download APK <span className="text-[10px] px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30">v3.0</span></a></li>
+                <li><a href="/Magic Calculator.apk" download="Magic Calculator.apk" className="hover:text-cyan-300 transition-colors flex items-center gap-1">Download APK <span className="text-[10px] px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30">v3.0</span></a></li>
               </ul>
             </div>
 
@@ -202,7 +190,7 @@ export const Footer: React.FC = () => {
                     <li><a href="#features" className="hover:text-white transition-colors block">Features</a></li>
                     <li><a href="#demos" className="hover:text-white transition-colors block">Magic Demos</a></li>
                     <li><a href="#how-it-works" className="hover:text-white transition-colors block">How It Works</a></li>
-                    <li><a href="/Magic Calculator.apk" download="Magic Calculator.apk" onClick={() => trackDownload('footer_mobile_link')} className="hover:text-cyan-300 transition-colors block">Download APK</a></li>
+                    <li><a href="/Magic Calculator.apk" download="Magic Calculator.apk" className="hover:text-cyan-300 transition-colors block">Download APK</a></li>
                   </ul>
                 </motion.div>
               )}
@@ -230,7 +218,6 @@ export const Footer: React.FC = () => {
                 <li className="flex items-center gap-1.5 text-gray-400"><ShieldCheck className="w-3.5 h-3.5 text-emerald-400" /> AES-256 Encryption</li>
                 <li><span className="text-gray-400">Local Sandbox Storage</span></li>
                 <li><span className="text-gray-400">Zero Log Privacy</span></li>
-                <li><span className="text-gray-400">Play Protect Certified</span></li>
               </ul>
             </div>
 
@@ -247,62 +234,12 @@ export const Footer: React.FC = () => {
                     <li className="flex items-center gap-1.5 text-gray-400"><ShieldCheck className="w-3.5 h-3.5 text-emerald-400" /> AES-256 Encryption</li>
                     <li><span className="text-gray-400 block">Local Sandbox Storage</span></li>
                     <li><span className="text-gray-400 block">Zero Log Privacy</span></li>
-                    <li><span className="text-gray-400 block">Play Protect Certified</span></li>
                   </ul>
                 </motion.div>
               )}
             </AnimatePresence>
           </div>
 
-        </div>
-
-        {/* Small Inner Bottom Section: Live Download Analytics Bar */}
-        <div className="mt-8 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-purple-950/30 via-[#0b0b18] to-cyan-950/30 border border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 shadow-xl">
-          <div className="flex items-center gap-3 w-full sm:w-auto">
-            <div className="w-9 h-9 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-cyan-400 shrink-0">
-              <Activity className="w-4 h-4" />
-            </div>
-            <div className="text-left">
-              <div className="flex items-center gap-2">
-                <span className="relative flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-                </span>
-                <span className="text-xs font-bold text-white uppercase tracking-wider">Live APK Download Counter</span>
-              </div>
-              <p className="text-[11px] text-gray-400">Real-time sync on every user install and click</p>
-            </div>
-          </div>
-
-          <div className="flex items-center justify-between sm:justify-end w-full sm:w-auto gap-4 sm:gap-6 pt-3 sm:pt-0 border-t sm:border-t-0 border-white/10">
-            <div className="text-left sm:text-right">
-              <div className="text-[10px] uppercase tracking-wider text-gray-400 font-semibold">Total Downloads</div>
-              <div className="text-xl sm:text-2xl font-black font-mono text-cyan-300 flex items-center gap-1.5 justify-start sm:justify-end">
-                <Download className="w-4 h-4 text-cyan-400" />
-                {stats.totalDownloads.toLocaleString()}
-              </div>
-            </div>
-
-            <div className="h-8 w-px bg-white/10"></div>
-
-            <div className="text-left sm:text-right">
-              <div className="text-[10px] uppercase tracking-wider text-gray-400 font-semibold">Today's Installs</div>
-              <div className="text-xl sm:text-2xl font-black font-mono text-emerald-400 flex items-center gap-1 justify-start sm:justify-end">
-                <TrendingUp className="w-4 h-4" />
-                +{stats.todayDownloads}
-              </div>
-            </div>
-
-            <a
-              href="/Magic Calculator.apk"
-              download="Magic Calculator.apk"
-              onClick={() => trackDownload('footer_bottom_bar')}
-              className="hidden md:flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-purple-600/30 hover:bg-purple-600/50 border border-purple-500/40 text-cyan-200 text-xs font-semibold transition-all hover:scale-105"
-            >
-              <Download className="w-3.5 h-3.5" />
-              Download APK
-            </a>
-          </div>
         </div>
 
         {/* Bottom Divider */}

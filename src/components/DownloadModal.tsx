@@ -1,7 +1,6 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { X, Download, ShieldCheck, Sparkles, Smartphone, QrCode } from 'lucide-react';
-import { trackDownload } from '../utils/downloadTracker';
 
 interface DownloadModalProps {
   isOpen: boolean;
@@ -39,7 +38,7 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ isOpen, onClose })
               </div>
 
               <span className="text-[10px] sm:text-xs uppercase tracking-wider text-purple-400 font-bold mb-1.5 inline-block">
-                Official Google Play Release
+                Android APK
               </span>
               <h3 className="font-heading font-bold text-lg sm:text-2xl text-white mb-2 leading-tight">
                 Download Magic Calculator
@@ -64,7 +63,6 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ isOpen, onClose })
                 <a
                   href="/Magic Calculator.apk"
                   download="Magic Calculator.apk"
-                  onClick={() => trackDownload('download_modal')}
                   className="w-full py-3 sm:py-3.5 rounded-xl sm:rounded-2xl bg-gradient-to-r from-purple-600 via-fuchsia-600 to-cyan-500 text-white font-bold text-xs sm:text-sm shadow-lg shadow-purple-600/30 flex items-center justify-center gap-2 hover:opacity-95 transition-opacity"
                 >
                   <Download className="w-4 h-4 text-cyan-200" />
@@ -79,9 +77,6 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ isOpen, onClose })
                 </button>
               </div>
 
-              <div className="mt-4 flex items-center justify-center gap-1.5 text-[11px] sm:text-xs text-emerald-400">
-                <ShieldCheck className="w-3.5 h-3.5" /> Verified Secure APK • Play Protect Certified
-              </div>
             </div>
           </motion.div>
         </div>
