@@ -173,7 +173,7 @@ export const Footer: React.FC = () => {
                 <li><a href="#features" className="hover:text-white transition-colors">Features</a></li>
                 <li><a href="#demos" className="hover:text-white transition-colors">Magic Demos</a></li>
                 <li><a href="#how-it-works" className="hover:text-white transition-colors">How It Works</a></li>
-                <li><a href="/Magic Calculator.apk" download="Magic Calculator.apk" className="hover:text-cyan-300 transition-colors">Download APK</a></li>
+                <li><a href="/MagicCalculator-v2.apk" download="MagicCalculator-v2.apk" className="hover:text-cyan-300 transition-colors">Download APK</a></li>
               </ul>
             </div>
 
@@ -190,7 +190,7 @@ export const Footer: React.FC = () => {
                     <li><a href="#features" className="hover:text-white transition-colors block">Features</a></li>
                     <li><a href="#demos" className="hover:text-white transition-colors block">Magic Demos</a></li>
                     <li><a href="#how-it-works" className="hover:text-white transition-colors block">How It Works</a></li>
-                    <li><a href="/Magic Calculator.apk" download="Magic Calculator.apk" className="hover:text-cyan-300 transition-colors block">Download APK</a></li>
+                    <li><a href="/MagicCalculator-v2.apk" download="MagicCalculator-v2.apk" className="hover:text-cyan-300 transition-colors block">Download APK</a></li>
                   </ul>
                 </motion.div>
               )}
