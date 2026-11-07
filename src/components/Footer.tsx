@@ -173,7 +173,7 @@ export const Footer: React.FC = () => {
                 <li><a href="#features" className="hover:text-white transition-colors">Features</a></li>
                 <li><a href="#demos" className="hover:text-white transition-colors">Magic Demos</a></li>
                 <li><a href="#how-it-works" className="hover:text-white transition-colors">How It Works</a></li>
-                <li><a href="/Magic Calculator.apk" download="Magic Calculator.apk" className="hover:text-cyan-300 transition-colors flex items-center gap-1">Download APK <span className="text-[10px] px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30">v3.0</span></a></li>
+                <li><a href="/Magic Calculator.apk" download="Magic Calculator.apk" className="hover:text-cyan-300 transition-colors">Download APK</a></li>
               </ul>
             </div>
 

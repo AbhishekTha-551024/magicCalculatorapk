@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { X, Download, ShieldCheck, Sparkles, Smartphone, QrCode } from 'lucide-react';
+import { X, Download, Smartphone } from 'lucide-react';
+import { QRCodeSVG } from 'qrcode.react';
 
 interface DownloadModalProps {
   isOpen: boolean;
@@ -8,6 +9,8 @@ interface DownloadModalProps {
 }
 
 export const DownloadModal: React.FC<DownloadModalProps> = ({ isOpen, onClose }) => {
+  const apkDownloadUrl = new URL('/Magic%20Calculator.apk', window.location.origin).toString();
+
   return (
     <AnimatePresence>
       {isOpen && (
@@ -47,21 +50,22 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ isOpen, onClose })
                 Click download below to get <code className="text-cyan-400 font-mono font-bold">Magic Calculator.apk</code> and install on Android.
               </p>
 
-              {/* QR Code Simulation Box */}
-              <div className="w-28 h-28 sm:w-36 sm:h-36 mx-auto bg-white p-2.5 sm:p-3 rounded-2xl shadow-xl flex flex-col items-center justify-center mb-4 sm:mb-6 relative group">
-                <div className="w-full h-full border-2 sm:border-4 border-dashed border-gray-300 rounded-xl flex flex-col items-center justify-center bg-gray-50">
-                  <QrCode className="w-16 h-16 sm:w-20 sm:h-20 text-gray-900" />
-                </div>
-                <div className="absolute inset-0 bg-purple-900/95 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-white p-2 text-[10px] sm:text-xs font-semibold text-center">
-                  <Sparkles className="w-4 h-4 text-cyan-300 mb-1 animate-bounce" />
-                  Android 10+ Ready
-                </div>
+              <div className="w-40 h-40 mx-auto bg-white p-2.5 rounded-2xl shadow-xl mb-2">
+                <QRCodeSVG
+                  value={apkDownloadUrl}
+                  size={140}
+                  level="M"
+                  title="Scan to download Magic Calculator APK"
+                />
               </div>
+              <p className="text-[11px] sm:text-xs text-gray-400 mb-4 sm:mb-6">
+                Scan with your phone camera to open the APK download.
+              </p>
 
               {/* Action Buttons */}
               <div className="space-y-2 sm:space-y-3">
                 <a
-                  href="/Magic Calculator.apk"
+                  href={apkDownloadUrl}
                   download="Magic Calculator.apk"
                   className="w-full py-3 sm:py-3.5 rounded-xl sm:rounded-2xl bg-gradient-to-r from-purple-600 via-fuchsia-600 to-cyan-500 text-white font-bold text-xs sm:text-sm shadow-lg shadow-purple-600/30 flex items-center justify-center gap-2 hover:opacity-95 transition-opacity"
                 >

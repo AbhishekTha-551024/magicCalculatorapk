@@ -124,7 +124,7 @@ export const HowItWorks: React.FC = () => {
               <div>
                 <div className="flex items-center justify-between mb-6">
                   <span className="text-xs font-mono text-purple-300 uppercase tracking-widest">
-                    Live Stage {steps[activeStep].step} of 04
+                    Demo Step {steps[activeStep].step} of 04
                   </span>
                   <div className="w-3 h-3 rounded-full bg-cyan-400 animate-ping" />
                 </div>
@@ -149,7 +149,7 @@ export const HowItWorks: React.FC = () => {
                     {steps[activeStep].icon}
                   </div>
                   <div>
-                    <div className="text-xs text-gray-400 font-medium">Status Simulation</div>
+                    <div className="text-xs text-gray-400 font-medium">Illustrative preview — not live app data</div>
                     <div className="text-sm font-bold text-white font-mono">{steps[activeStep].previewContent}</div>
                   </div>
                 </div>
