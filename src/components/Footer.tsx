@@ -255,6 +255,17 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
+        {/* Legal Links */}
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-xs text-gray-500">
+          <a href="/privacy.html" className="hover:text-cyan-400 transition-colors">Privacy Policy</a>
+          <span className="text-gray-700">·</span>
+          <a href="/terms.html" className="hover:text-cyan-400 transition-colors">Terms of Service</a>
+          <span className="text-gray-700">·</span>
+          <a href="/refund.html" className="hover:text-cyan-400 transition-colors">Refund Policy</a>
+          <span className="text-gray-700">·</span>
+          <a href="mailto:jagatrajjagatraj55102@gmail.com" className="hover:text-cyan-400 transition-colors">Contact</a>
+        </div>
+
       </div>
     </footer>
   );

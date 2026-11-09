@@ -25,6 +25,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDownload }) => {
     { name: 'How It Works', href: '#how-it-works' },
   ];
 
+  const legalLinks = [
+    { name: 'Privacy Policy', href: '/privacy.html' },
+    { name: 'Terms of Service', href: '/terms.html' },
+    { name: 'Refund Policy', href: '/refund.html' },
+  ];
+
   return (
     <header className="fixed top-0 left-0 right-0 z-50 px-4 sm:px-6 pt-4 sm:pt-6">
       <motion.nav
@@ -67,6 +73,27 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDownload }) => {
               <span className="absolute bottom-0 left-0 w-0 h-[2px] bg-gradient-to-r from-purple-500 to-cyan-400 group-hover:w-full transition-all duration-300 rounded-full" />
             </a>
           ))}
+
+          {/* Legal dropdown */}
+          <div className="relative group">
+            <button className="text-sm font-medium text-gray-400 hover:text-white transition-colors flex items-center gap-1 py-1">
+              Legal
+              <svg className="w-3 h-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
+            </button>
+            <div className="absolute right-0 top-full mt-2 w-44 rounded-xl bg-[#0b0b16]/95 border border-white/10 shadow-2xl backdrop-blur-xl opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-all duration-200 z-50 py-1">
+              {legalLinks.map((link) => (
+                <a
+                  key={link.name}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block px-4 py-2.5 text-sm text-gray-300 hover:text-cyan-400 hover:bg-white/5 transition-colors"
+                >
+                  {link.name}
+                </a>
+              ))}
+            </div>
+          </div>
         </div>
 
         {/* CTA Button */}
@@ -116,6 +143,23 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDownload }) => {
                 {link.name}
               </a>
             ))}
+
+            {/* Legal links in mobile menu */}
+            <div className="border-t border-white/10 pt-3 mt-1">
+              <p className="text-[10px] uppercase tracking-widest text-gray-500 font-semibold mb-2 px-0.5">Legal</p>
+              {legalLinks.map((link) => (
+                <a
+                  key={link.name}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block text-sm text-gray-400 hover:text-cyan-400 py-1.5 transition-colors"
+                >
+                  {link.name}
+                </a>
+              ))}
+            </div>
             <button
               onClick={() => {
                 setMobileMenuOpen(false);
