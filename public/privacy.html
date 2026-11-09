@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Magic Calculator</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0d0d0f; color: #e2e2e5; line-height: 1.7; font-size: 16px; }
+    header { background: #111114; border-bottom: 1px solid #2a2a35; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    header .brand { font-weight: 700; font-size: 1.1rem; color: #00e5ff; text-decoration: none; }
+    header nav { display: flex; gap: 16px; margin-left: auto; }
+    header nav a { color: #aaa; text-decoration: none; font-size: 0.9rem; }
+    header nav a:hover, header nav a[aria-current] { color: #00e5ff; }
+    main { max-width: 820px; margin: 0 auto; padding: 40px 24px 80px; }
+    h1 { font-size: 2rem; color: #00e5ff; margin-bottom: 8px; }
+    .meta { color: #888; font-size: 0.85rem; margin-bottom: 36px; }
+    h2 { font-size: 1.25rem; color: #fff; margin: 36px 0 10px; border-left: 3px solid #00e5ff; padding-left: 10px; }
+    h3 { font-size: 1rem; color: #ccc; margin: 20px 0 6px; }
+    p { margin-bottom: 12px; color: #ccc; }
+    ul, ol { margin: 8px 0 14px 24px; color: #ccc; }
+    li { margin-bottom: 6px; }
+    a { color: #00e5ff; }
+    .placeholder { background: #2a1a00; color: #ffcc66; padding: 2px 6px; border-radius: 4px; font-weight: 600; font-style: normal; }
+    .notice { background: #1a1a2e; border: 1px solid #2a2a55; border-radius: 8px; padding: 14px 18px; margin-bottom: 28px; color: #aaa; font-size: 0.9rem; }
+    footer { text-align: center; padding: 24px; color: #555; font-size: 0.82rem; border-top: 1px solid #1e1e28; }
+    @media (max-width: 600px) { h1 { font-size: 1.5rem; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <a class="brand" href="https://magiccalcs.in">🎩 Magic Calculator</a>
+  <nav>
+    <a href="/privacy.html" aria-current="true">Privacy Policy</a>
+    <a href="/terms.html">Terms of Service</a>
+    <a href="/refund.html">Refund Policy</a>
+  </nav>
+</header>
+
+<main>
+  <div class="notice">
+    ⚠️ This document is a template and should be reviewed by a qualified lawyer before publishing.
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">Version 2.2 &nbsp;·&nbsp; Effective date: <span class="placeholder">[DATE]</span> &nbsp;·&nbsp; App package: com.magic.calculator</p>
+
+  <!-- 1 -->
+  <h2>1. Introduction and Who We Are</h2>
+  <p>Welcome to <strong>Magic Calculator</strong> (premium tier: "CalcMagic Pro" / "Magic Calculator Pro"), a mentalism and magic-trick app for Android. It looks like a normal calculator but contains hidden features including free tricks, premium tricks, alternate app icons, a lock-screen disguise, a hidden gallery viewer, voice and wallpaper tricks, and peer-to-peer (P2P) pairing between two phones.</p>
+  <p>The app and the website <a href="https://magiccalcs.in" target="_blank">https://magiccalcs.in</a> are operated by:</p>
+  <ul>
+    <li><strong>Developer / Owner:</strong> <span class="placeholder">[YOUR NAME OR BUSINESS NAME]</span>, India</li>
+    <li><strong>Contact e-mail:</strong> <span class="placeholder">[SUPPORT EMAIL]</span></li>
+  </ul>
+  <p>This Privacy Policy explains what personal data we collect when you use the app or the website, why we collect it, how we use it, and your rights over it. Please read it carefully.</p>
+
+  <!-- 2 -->
+  <h2>2. Information We Collect</h2>
+
+  <h3>2.1 Account Information (Google Sign-In)</h3>
+  <p>When you sign in with Google, Firebase Authentication receives from Google and passes to us:</p>
+  <ul>
+    <li>Your <strong>display name</strong> (as set in your Google account)</li>
+    <li>Your <strong>e-mail address</strong></li>
+    <li>Your <strong>Firebase User ID (UID)</strong> — a unique random string; we use it as your internal account key</li>
+    <li>A Google profile photo URL (we do not store this; it is only displayed in the app UI from your Google account)</li>
+  </ul>
+  <p>We do not receive your Google password, contacts, or any other Google account data.</p>
+
+  <h3>2.2 Premium and Payment Records</h3>
+  <p>When you purchase a premium plan, our server stores in Firestore (under your UID):</p>
+  <ul>
+    <li>Razorpay Payment ID (e.g., pay_…), Order ID</li>
+    <li>Plan type (Weekly, Monthly, 1 Year, Lifetime)</li>
+    <li>Amount, currency (INR), payment method (UPI, card, etc.), status</li>
+    <li>Purchase date and expiry date/timestamp</li>
+    <li>Your e-mail address (for receipt and support purposes)</li>
+  </ul>
+  <p>We <strong>never</strong> see, receive, or store your UPI PIN, card number, CVV, bank account number, or any payment credentials. Those are handled entirely by Razorpay under its own privacy policy.</p>
+
+  <h3>2.3 P2P Pairing Data</h3>
+  <p>The app's P2P sync feature lets two devices pair and share trick data in real time. To enable this, temporary session identifiers and magic trick IDs are stored in Firestore collections named <code>magic_ids</code>, <code>requests</code>, and <code>sessions</code>. These records do not contain the content of your tricks; they contain only technical pairing codes and timestamps. They are used only for the duration of the pairing session.</p>
+
+  <h3>2.4 App Configuration and Update Checks</h3>
+  <p>At launch the app reads a public, non-personalised document from the Firestore collection <code>app_config</code>. This contains the latest app version number and update information. No personal data is involved in this request.</p>
+
+  <h3>2.5 Data Processed Only on Your Device</h3>
+  <p>The following data is created and processed entirely on your device and is <strong>never sent to our servers</strong>:</p>
+  <ul>
+    <li>Hidden gallery photos and media you store inside the app</li>
+    <li>Trick preferences and calculator history</li>
+    <li>Lock-screen and alternate-icon disguise settings</li>
+    <li>Microphone input (used only for voice-activated tricks, processed locally)</li>
+    <li>Any other locally stored app settings</li>
+  </ul>
+
+  <h3>2.6 Information We Do NOT Collect</h3>
+  <p>We do not collect, use, or share:</p>
+  <ul>
+    <li>Precise or approximate device location</li>
+    <li>Contacts, call logs, SMS, or calendar data</li>
+    <li>Advertising identifiers</li>
+    <li>Analytics or crash-reporting data (no analytics or crash-reporting SDK is integrated)</li>
+    <li>Browsing history or usage statistics beyond what is described above</li>
+  </ul>
+
+  <!-- 3 -->
+  <h2>3. How We Use Your Information</h2>
+  <ul>
+    <li><strong>To provide the app:</strong> authenticate you and show your premium status.</li>
+    <li><strong>To process payments:</strong> create Razorpay orders, verify payment signatures, and unlock premium features.</li>
+    <li><strong>To support you:</strong> if you email us, we use the payment ID and registered e-mail to look up your account and resolve issues.</li>
+    <li><strong>To keep the app updated:</strong> read the public <code>app_config</code> document to notify you of new versions.</li>
+    <li><strong>To enable P2P pairing:</strong> temporary pairing records are stored only for active sessions.</li>
+    <li><strong>Legal compliance:</strong> retain payment records as required by Indian accounting and tax law.</li>
+  </ul>
+  <p>We do not use your data for advertising, profiling, or any purpose not listed above.</p>
+
+  <!-- 4 -->
+  <h2>4. Payments and Razorpay</h2>
+  <p>All payments are processed by <strong>Razorpay Software Private Limited</strong>. When you tap "Pay", our server creates a payment order on Razorpay and sends the order details to the app. The Razorpay checkout sheet opens inside the app. You enter your payment credentials directly into Razorpay's secure interface — we never see them.</p>
+  <p>After payment, Razorpay sends us a payment ID and a cryptographic signature. Our server verifies the signature and, only if it is valid, marks your account as premium in Firestore.</p>
+  <p><strong>What we store:</strong> Payment ID, Order ID, plan, amount, currency, method, status, and dates.</p>
+  <p><strong>What we never store:</strong> UPI PIN, card number, CVV, bank account details, or OTPs.</p>
+  <p>Razorpay's Privacy Policy: <a href="https://razorpay.com/privacy/" target="_blank">https://razorpay.com/privacy/</a></p>
+
+  <!-- 5 -->
+  <h2>5. Third-Party Services</h2>
+  <ul>
+    <li>
+      <strong>Firebase (Google LLC)</strong> — Authentication, Firestore database.<br>
+      Policy: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a>
+    </li>
+    <li>
+      <strong>Razorpay Software Private Limited</strong> — Payment processing.<br>
+      Policy: <a href="https://razorpay.com/privacy/" target="_blank">https://razorpay.com/privacy/</a>
+    </li>
+    <li>
+      <strong>Vercel Inc.</strong> — Serverless backend hosting (our payment-verification server runs on Vercel).<br>
+      Policy: <a href="https://vercel.com/legal/privacy-policy" target="_blank">https://vercel.com/legal/privacy-policy</a>
+    </li>
+  </ul>
+  <p>We do not share your data with any other third party except as described in Section 8.</p>
+
+  <!-- 6 -->
+  <h2>6. Device Permissions</h2>
+  <p>The app requests the following Android permissions. Each is used only for the purpose stated.</p>
+  <div class="notice" style="margin-top:0;">
+    ⚠️ <strong>Permissions list not yet provided.</strong> Please paste your AndroidManifest.xml permissions below and we will add each one with its purpose and whether data leaves the device.
+  </div>
+  <p><span class="placeholder">[PASTE PERMISSIONS FROM AndroidManifest.xml — e.g. INTERNET, CAMERA, RECORD_AUDIO, READ_EXTERNAL_STORAGE, POST_NOTIFICATIONS, etc. — and for each: purpose + on-device or sent to server]</span></p>
+  <p>Default assumption for all sensitive permissions: data stays on the device unless explicitly stated otherwise.</p>
+
+  <!-- 7 -->
+  <h2>7. Data Stored on Device vs on Our Servers</h2>
+  <ul>
+    <li><strong>On our servers (Firestore):</strong> your UID, name, e-mail, premium status, expiry date, payment records, P2P pairing session data.</li>
+    <li><strong>On your device only:</strong> hidden gallery media, trick settings, calculator history, disguise configuration, locally processed microphone input.</li>
+    <li><strong>On Razorpay's servers:</strong> full payment credentials and transaction data under their policy.</li>
+  </ul>
+
+  <!-- 8 -->
+  <h2>8. Data Sharing</h2>
+  <p>We do <strong>not sell</strong> your personal data to anyone.</p>
+  <p>We share data only:</p>
+  <ul>
+    <li>With <strong>Firebase / Google, Razorpay, and Vercel</strong> as described in Section 5, solely to operate the service.</li>
+    <li>When <strong>required by law</strong> — for example, in response to a lawful order from a court or government authority in India.</li>
+  </ul>
+
+  <!-- 9 -->
+  <h2>9. Data Retention</h2>
+  <ul>
+    <li><strong>Payment records</strong> are retained for <span class="placeholder">[PERIOD — e.g. 7 years]</span> as required by Indian accounting and tax law (GST, Income Tax Act).</li>
+    <li><strong>P2P session data</strong> is retained only while a session is active and is deleted once the session ends or times out.</li>
+    <li><strong>Account data</strong> (name, e-mail, premium status) is retained until you request deletion.</li>
+  </ul>
+
+  <!-- 10 -->
+  <h2>10. Account and Data Deletion</h2>
+  <p>You may request deletion of your account and personal data at any time by emailing <span class="placeholder">[SUPPORT EMAIL]</span> from your registered e-mail address. Please include "Data Deletion Request" in the subject line.</p>
+  <p>We will process your request within <span class="placeholder">[X — e.g. 30]</span> days. We will delete your Firestore account document, premium status, and P2P session data.</p>
+  <p><strong>What we retain after deletion:</strong> payment transaction records for the legal retention period stated in Section 9 (minimum data only — payment IDs and amounts, without name or e-mail where technically possible).</p>
+
+  <!-- 11 -->
+  <h2>11. Security</h2>
+  <ul>
+    <li>All data in transit is encrypted using <strong>HTTPS / TLS</strong>.</li>
+    <li>Firestore security rules allow only our verified server to write premium status — users cannot grant themselves premium access.</li>
+    <li>Payment verification uses Razorpay's <strong>server-side signature check</strong>; a payment is accepted only if the cryptographic signature matches.</li>
+    <li>Firebase Authentication tokens are used to verify that every Firestore write belongs to the correct user.</li>
+  </ul>
+  <p>No system is 100% secure. If you discover a vulnerability, please report it to <span class="placeholder">[SUPPORT EMAIL]</span>.</p>
+
+  <!-- 12 -->
+  <h2>12. Children's Privacy</h2>
+  <p>Magic Calculator is not directed at children under <span class="placeholder">[13 or 18 — confirm]</span> years of age. We do not knowingly collect personal data from children. If you believe a child has provided us with personal data, please contact us and we will delete it promptly.</p>
+
+  <!-- 13 -->
+  <h2>13. Your Rights (DPDPA 2023 and Applicable Law)</h2>
+  <p>Under the <strong>Digital Personal Data Protection Act, 2023 (India)</strong> and other applicable laws, you have the right to:</p>
+  <ul>
+    <li><strong>Access</strong> the personal data we hold about you.</li>
+    <li><strong>Correction</strong> of inaccurate or incomplete personal data.</li>
+    <li><strong>Erasure</strong> of your personal data (subject to legal retention requirements).</li>
+    <li><strong>Grievance redressal</strong> — if you believe we have not handled your data lawfully.</li>
+    <li><strong>Nominate</strong> a person to exercise these rights on your behalf in the event of your death or incapacity (as provided under the DPDPA).</li>
+  </ul>
+  <p>To exercise any right, email <span class="placeholder">[SUPPORT EMAIL]</span> with the subject line "Data Rights Request". We will respond within <span class="placeholder">[X — e.g. 30]</span> days.</p>
+  <p><strong>Grievance Officer:</strong><br>
+  Name: <span class="placeholder">[NAME]</span><br>
+  E-mail: <span class="placeholder">[EMAIL]</span><br>
+  Response time: within <span class="placeholder">[X]</span> days of receipt.</p>
+
+  <!-- 14 -->
+  <h2>14. International Data Transfer</h2>
+  <p>Firebase (Google) and Vercel servers may be located outside India, including in the United States and other countries. By using the app, you consent to your data being transferred to and processed in those countries, subject to the data protection practices of Google and Vercel as described in their respective privacy policies.</p>
+
+  <!-- 15 -->
+  <h2>15. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. If we make material changes, we will notify you by updating the "Effective date" at the top of this page and, where possible, through a notice in the app. Your continued use of the app after the updated policy is posted constitutes your acceptance of the changes.</p>
+  <p>Previous versions are available on request by emailing <span class="placeholder">[SUPPORT EMAIL]</span>.</p>
+
+  <!-- 16 -->
+  <h2>16. Contact and Grievance Officer</h2>
+  <p>For any privacy questions, data requests, or grievances:</p>
+  <ul>
+    <li><strong>Grievance Officer:</strong> <span class="placeholder">[NAME]</span></li>
+    <li><strong>E-mail:</strong> <span class="placeholder">[SUPPORT EMAIL]</span></li>
+    <li><strong>Developer:</strong> <span class="placeholder">[YOUR NAME OR BUSINESS NAME]</span>, India</li>
+  </ul>
+</main>
+
+<footer>
+  Magic Calculator &nbsp;·&nbsp; <span class="placeholder">[SUPPORT EMAIL]</span> &nbsp;·&nbsp; Effective: <span class="placeholder">[DATE]</span> &nbsp;·&nbsp; Version 2.2<br>
+  &copy; <span class="placeholder">[YEAR]</span> <span class="placeholder">[YOUR NAME OR BUSINESS NAME]</span>. All rights reserved.
+</footer>
+
+</body>
+</html>
+
